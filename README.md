@@ -99,7 +99,7 @@ The production-ready files will be generated in the `dist` directory.
 
 ## Author
 
-**Mohd Shoaib**
+**Prakhar Tripathi**
 GitHub: [https://github.com/YOUR-USERNAME](https://github.com/Shoaib552)
 
 ## License
